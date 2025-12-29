@@ -1,0 +1,121 @@
+* 
+  {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+  font-family: 'segoe UI',tahoma, sans-serif
+}
+
+body{
+     background: #f5f5f5;
+     color: #333;
+     line-height: 1.6;
+     padding: 20px;
+}
+.cantainer {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba( 0 , 0 , 0 , 0.1 );
+}
+/*هدر*/
+header{
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #4CAF50;
+}
+profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #4CAF50;
+    margin-bottom: 15px;
+}
+h1{
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+title{
+    color: #4CAF50;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+/*بخش ها*/
+contact{
+    color: #666;
+    margin-top: 10px;
+
+}
+section{
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+h2{
+    color: #2c3e50;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #ddd;
+}
+ul{
+    list-style: none;
+    padding-right: 20px;
+}
+li{
+    margin-bottom: 8px;
+    padding-right: 10px;
+    position: relative;
+}
+li:before{
+    content: "green";
+    color: #4CAF50;
+    position: absolute;
+    right: -20px;
+}
+job{
+    margin-bottom: 20px;
+}
+date{
+    color: #666;
+    font-size: 0.9em;
+    margin: 5px 0;
+}
+/*دکمه*/
+btn{ 
+    display: inline-block;
+    background: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+btn:hover{
+    background: #45a049;
+}
+/*فوتر*/
+footer{
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    color: #777;
+}
+/*موبایل*/
+@media {max-width: 600px;
+    container{
+        padding: 15px;
+    }
+     profile-pic{
+        width: 120px;
+        height: 120px;
+     }
+     section{
+        padding: 15px;
+     }
+}
